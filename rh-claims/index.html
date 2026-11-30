@@ -80,7 +80,7 @@ try { var t = localStorage.getItem("theme"); if (t === "light" || t === "dark") 
 <div class="md-head">
   <p class="kicker">Riemann Hypothesis</p>
   <h1>Updates on the claims about the Riemann Hypothesis</h1>
-  <p class="lede">Links to documents about the two claimed proofs announced on November 20, 2026, and to my own resources about the Riemann Hypothesis. Last updated November 28, 2026.</p>
+  <p class="lede">Links to documents about the two claimed proofs announced on November 20, 2026, and to my own resources about the Riemann Hypothesis. Last updated November 29, 2026.</p>
 </div>
 
 <div class="rh-cards" role="tablist" aria-label="Sections">
@@ -88,7 +88,7 @@ try { var t = localStorage.getItem("theme"); if (t === "light" || t === "dark") 
     <span class="rh-card-k">Claim 1</span>
     <span class="rh-card-t">Alpöge+Claude’s claim</span>
     <span class="rh-card-d">The proof, its Lean verification, and digests of the argument.</span>
-    <span class="rh-card-n">13 links</span>
+    <span class="rh-card-n">16 links</span>
   </button>
   <button class="rh-card" type="button" role="tab" id="tab-masullo" aria-controls="masullo" aria-selected="false">
     <span class="rh-card-k">Claim 2</span>
@@ -177,6 +177,25 @@ try { var t = localStorage.getItem("theme"); if (t === "light" || t === "dark") 
       <span class="md-outlet">GitHub</span>
       <a class="md-title" href="https://github.com/JoseBrox/GRH_distillation" rel="noopener">Distilling the Generalized Riemann Hypothesis, by Jose Brox</a>
       <span class="md-note">A distillation and simplification of the Lean proof into a shorter, human-readable proof of RH and of GRH for Dirichlet characters, with a short guide, manuscripts and proof maps. Work in progress.</span>
+    </li>
+  </ul>
+
+  <h3>Extensions to number fields</h3>
+  <ul>
+    <li>
+      <span class="md-outlet">Axiom Math · GitHub</span>
+      <a class="md-title" href="https://github.com/AxiomMath/erh-totally-real" rel="noopener">erh-totally-real: the extended Riemann hypothesis for totally real fields, in Lean 4</a>
+      <span class="md-note">A Lean 4 proof, building on Alpöge’s Lean proof, that Dedekind zeta functions of totally real fields have no zeros with real part above 1/2. It is conditional on three published theorems, which enter as axioms.</span>
+    </li>
+    <li>
+      <span class="md-outlet">Hexagon · Nov 29</span>
+      <a class="md-title" href="https://hexagonmath.org/2611.01389v1" rel="noopener">The Extended Riemann Hypothesis for Dedekind zeta functions of totally real fields</a>
+      <span class="md-note">The accompanying 73-page preprint from Axiom Math, extending the method of Alpöge and Claude; it also treats CM fields.</span>
+    </li>
+    <li>
+      <span class="md-outlet">Hexagon 2611.01371v1 · PDF</span>
+      <a class="md-title" href="https://rh-polymath.zulipchat.com/user_uploads/99625/nbIu-WvSJCXBP6UtOBqnPysm/Hexagon_2611.01371v1_GRH_Totally_Real_CM_Dedekind.pdf" rel="noopener">The Riemann Hypothesis for Dedekind Zeta Functions of Totally Real and CM Fields</a>
+      <span class="md-note">A preprint on the same question, shared on the RH polymath Zulip.</span>
     </li>
   </ul>
 </section>
