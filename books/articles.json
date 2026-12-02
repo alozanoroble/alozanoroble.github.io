@@ -975,6 +975,32 @@
    "n": 36
   },
   {
+   "key": "43",
+   "title": "Teaching Debut",
+   "where": "Notices of the AMS 73 (2026), no. 8, 651–655",
+   "date": "2026-09",
+   "year": "2026",
+   "preprint": false,
+   "category": "Expository & Historical",
+   "tags": [
+    "teaching",
+    "career"
+   ],
+   "abstract": "A personal essay, in the Notices' Career section, about the author's first day of teaching, as a graduate teaching assistant at Boston University in September 2001. It recalls the week leading up to it: a TA orientation, Boston's moving day, starting a reading course on elliptic curves with his future advisor David Rohrlich, and meeting his future wife. It also recalls the nerves of a non-native English speaker facing a classroom for the first time. The first discussion section goes well, but it ends as news of the September 11 attacks arrives. The essay reflects on what that day taught him about teaching and his students, and on why he still welcomes first-day jitters.",
+   "abstract_source": "summary",
+   "summary": true,
+   "doi": "10.1090/noti3381",
+   "authors": [
+    "Álvaro Lozano-Robledo"
+   ],
+   "arxiv": null,
+   "html": null,
+   "msc": [],
+   "link": null,
+   "file": "Lozano-Robledo__Teaching_Debut.pdf",
+   "n": 37
+  },
+  {
    "key": "40",
    "title": "The image of the adelic Galois representation of an elliptic curve with complex multiplication",
    "where": "preprint",
@@ -1000,7 +1026,7 @@
    ],
    "link": null,
    "file": "Lozano-Robledo__Image_of_the_Adelic_Galois_Representation_CM.pdf",
-   "n": 37
+   "n": 38
   },
   {
    "key": "41",
@@ -1027,7 +1053,7 @@
    "msc": [],
    "link": null,
    "file": "Lozano-Robledo__Rank_Growth_Multi-Quadratic_Extensions.pdf",
-   "n": 38
+   "n": 39
   },
   {
    "key": "42",
@@ -1057,7 +1083,7 @@
     "url": "https://hexagonmath.org/2610.00280v1"
    },
    "file": "Lozano-Robledo__Rank_34_Root_Number_-1_Quadratic_Field.pdf",
-   "n": 39
+   "n": 40
   }
  ],
  "order": [
@@ -1079,9 +1105,9 @@
   "Expository & Historical": "Survey and historical writing, several pieces in Spanish, on elliptic curves, Iwasawa theory, Wiles's proof, and the practice of mathematics itself."
  },
  "stats": {
-  "total": 39,
+  "total": 40,
   "abstracts": 36,
-  "summaries": 3,
+  "summaries": 4,
   "first": "2005",
   "last": "2026"
  }

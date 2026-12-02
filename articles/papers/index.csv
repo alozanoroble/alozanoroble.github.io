@@ -38,3 +38,4 @@ num,filename,source,reason,url,retrieved,bytes,sha256,site_pdf_date,arxiv_update
 40,Lozano-Robledo__Image_of_the_Adelic_Galois_Representation_CM.pdf,arxiv,only source,https://arxiv.org/pdf/2603.08545v2,2026-09-21,805960,d505c05abc306521d914b23887f322f5137bf998c586beb8e004e33cbb0dbaf2,,2026-06-17T21:19:09+00:00,2603.08545v2
 41,Lozano-Robledo__Rank_Growth_Multi-Quadratic_Extensions.pdf,arxiv,only source,https://arxiv.org/pdf/2610.31925v2,2026-11-13,468143,b8e74d69878d91638ee31f7567340dc404b78ba84a91738acfd3fac1bb86a8c2,,2026-11-04T18:07:17+00:00,2610.31925v2
 42,Lozano-Robledo__Rank_34_Root_Number_-1_Quadratic_Field.pdf,website,only source,https://hexagonmath.org/pdf/2610.00280v1,2026-11-13,476546,8a977c5c61b79ad83d38ad75bd3f08174b0930912ccee2749dd26d3683b0329f,,,
+43,Lozano-Robledo__Teaching_Debut.pdf,website,only source,https://www.ams.org/journals/notices/202608/rnoti-p651.pdf,2026-12-02,5368082,b12bf3f45373a9e9b3b0939b57452673beb81500c320ef4f8b95cc850c8621a2,,,
