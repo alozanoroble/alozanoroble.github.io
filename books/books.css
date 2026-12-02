@@ -70,6 +70,7 @@
 .abtn { font: inherit; font-size: 0.85rem; color: var(--muted); background: none; cursor: pointer;
   border: 1px solid var(--rule); border-radius: 6px; padding: 6px 11px; white-space: nowrap; }
 .abtn:hover { border-color: var(--accent); color: var(--accent); }
+.abtn[aria-pressed="true"] { background: var(--accent); border-color: var(--accent); color: var(--paper); }
 .av .chips { display: flex; flex-wrap: wrap; gap: 6px; padding-bottom: 12px; }
 .av .chip { font: inherit; font-size: 0.8rem; cursor: pointer; color: var(--muted); background: none;
   border: 1px solid var(--rule); border-radius: 99px; padding: 4px 11px; }

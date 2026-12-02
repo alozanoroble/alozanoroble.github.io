@@ -4,7 +4,7 @@
 (function () {
   var $ = function (id) { return document.getElementById(id); };
   var PDF_BASE = "../articles/papers/";
-  var ITEMS = [], ORDER = [], BLURB = {}, active = null, expanded = false, loaded = false;
+  var ITEMS = [], ORDER = [], BLURB = {}, active = null, expanded = false, loaded = false, chrono = false;
 
   // ----- view switch -----
   var views = { books: $("view-books"), articles: $("view-articles") };
@@ -71,12 +71,26 @@
     var main = $("av-main");
     if (!hits.length) { main.innerHTML = '<p class="empty">Nothing matches “' + esc(q) + "”.</p>"; return; }
     var out = "";
-    ORDER.forEach(function (cat) {
-      var group = hits.filter(function (i) { return i.category === cat; }).sort(function (a, b) { return b.n - a.n; });
-      if (!group.length) return;
-      out += '<section class="acat"><div class="h"><h3>' + esc(cat) + '</h3><span class="count">' + group.length + "</span></div>" +
-        '<p class="blurb">' + esc(BLURB[cat] || "") + '</p><ol class="alist">' + group.map(entry).join("") + "</ol></section>";
-    });
+    function section(head, blurb, group) {
+      return '<section class="acat"><div class="h"><h3>' + esc(head) + '</h3><span class="count">' + group.length + "</span></div>" +
+        (blurb ? '<p class="blurb">' + esc(blurb) + "</p>" : "") + '<ol class="alist">' + group.map(entry).join("") + "</ol></section>";
+    }
+    if (chrono) {
+      // Newest to oldest: n runs by print date, preprints last, so descending n
+      // puts preprints first, then each year from the most recent.
+      var sorted = hits.slice().sort(function (a, b) { return b.n - a.n; }), heads = [], groups = {};
+      sorted.forEach(function (it) {
+        var h = it.preprint ? "Preprints" : it.year;
+        if (!groups[h]) { groups[h] = []; heads.push(h); }
+        groups[h].push(it);
+      });
+      heads.forEach(function (h) { out += section(h, "", groups[h]); });
+    } else {
+      ORDER.forEach(function (cat) {
+        var group = hits.filter(function (i) { return i.category === cat; }).sort(function (a, b) { return b.n - a.n; });
+        if (group.length) out += section(cat, BLURB[cat] || "", group);
+      });
+    }
     main.innerHTML = out;
     main.querySelectorAll(".abs-btn:not([disabled])").forEach(function (b) {
       b.dataset.label = b.textContent;
@@ -134,6 +148,17 @@
     e.currentTarget.textContent = expanded ? "Collapse abstracts" : "Expand abstracts";
     document.querySelectorAll("#av-main .abs-btn:not([disabled])").forEach(function (b) { setAbs(b, expanded); });
   });
+  // "Newest first": one list by year instead of by topic. The choice is
+  // remembered in this browser only.
+  function setOrder(on) {
+    chrono = on;
+    var b = $("toggle-order");
+    b.setAttribute("aria-pressed", String(on));
+    b.title = on ? "Show the articles grouped by topic" : "Show the articles by year, newest first";
+    try { localStorage.setItem("articles-order", on ? "date" : "topic"); } catch (e) {}
+  }
+  try { if (localStorage.getItem("articles-order") === "date") setOrder(true); } catch (e) {}
+  $("toggle-order").addEventListener("click", function () { setOrder(!chrono); if (loaded) render(); });
   $("achips").addEventListener("click", function (e) {
     var b = e.target.closest(".chip");
     if (!b) return;

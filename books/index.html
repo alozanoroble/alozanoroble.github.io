@@ -81,6 +81,7 @@ try { var t = localStorage.getItem("theme"); if (t === "light" || t === "dark") 
   <div class="abar">
     <div class="arow">
       <input id="aq" type="search" placeholder="Search titles, abstracts, keywords…" aria-label="Search articles">
+      <button class="abtn" id="toggle-order" type="button" aria-pressed="false">Newest first</button>
       <button class="abtn" id="toggle-all" type="button">Expand abstracts</button>
     </div>
     <div class="chips" id="achips"></div>
