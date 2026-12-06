@@ -80,7 +80,7 @@ try { var t = localStorage.getItem("theme"); if (t === "light" || t === "dark") 
 <div class="md-head">
   <p class="kicker">Riemann Hypothesis</p>
   <h1>Updates on the claims about the Riemann Hypothesis</h1>
-  <p class="lede">Links to documents about the two claimed proofs announced on November 20, 2026, and to my own resources about the Riemann Hypothesis. Last updated November 29, 2026.</p>
+  <p class="lede">Links to documents about the two claimed proofs announced on November 20, 2026, and to my own resources about the Riemann Hypothesis. Last updated December 6, 2026.</p>
 </div>
 
 <div class="rh-cards" role="tablist" aria-label="Sections">
@@ -88,7 +88,7 @@ try { var t = localStorage.getItem("theme"); if (t === "light" || t === "dark") 
     <span class="rh-card-k">Claim 1</span>
     <span class="rh-card-t">Alpöge+Claude’s claim</span>
     <span class="rh-card-d">The proof, its Lean verification, and digests of the argument.</span>
-    <span class="rh-card-n">16 links</span>
+    <span class="rh-card-n">19 links</span>
   </button>
   <button class="rh-card" type="button" role="tab" id="tab-masullo" aria-controls="masullo" aria-selected="false">
     <span class="rh-card-k">Claim 2</span>
@@ -117,6 +117,15 @@ try { var t = localStorage.getItem("theme"); if (t === "light" || t === "dark") 
       <span class="md-outlet">The proof</span>
       <a class="md-title" href="https://alpo.ge/remark.pdf" rel="noopener">Alpöge’s note on the proof (PDF)</a>
       <span class="md-note">The four-page note announcing the proof of the Riemann Hypothesis and its generalization to Dirichlet L-functions, with the accompanying Lean formalization.</span>
+    </li>
+  </ul>
+
+  <h3>Responses</h3>
+  <ul>
+    <li>
+      <span class="md-outlet">Clay Mathematics Institute · Dec 4</span>
+      <a class="md-title" href="https://www.claymath.org/news/millennium-prize-problems-update/" rel="noopener">Millennium Prize Problems Update</a>
+      <span class="md-note">The Clay Institute’s statement on the announcement, which it calls “a moment of enormous historic significance.” It will monitor the claim closely, and notes that the prize rules predate today’s computers and formal proof verification.</span>
     </li>
   </ul>
 
@@ -177,6 +186,16 @@ try { var t = localStorage.getItem("theme"); if (t === "light" || t === "dark") 
       <span class="md-outlet">GitHub</span>
       <a class="md-title" href="https://github.com/JoseBrox/GRH_distillation" rel="noopener">Distilling the Generalized Riemann Hypothesis, by Jose Brox</a>
       <span class="md-note">A distillation and simplification of the Lean proof into a shorter, human-readable proof of RH and of GRH for Dirichlet characters, with a short guide, manuscripts and proof maps. Work in progress.</span>
+    </li>
+    <li>
+      <span class="md-outlet">Baiying Liu · arXiv 2611.38136</span>
+      <a class="md-title" href="https://arxiv.org/abs/2611.38136" rel="noopener">On a complete written proof of the Generalized Riemann Hypothesis for Dirichlet L-Functions</a>
+      <span class="md-note">A written proof of GRH for Dirichlet L-functions, following Sernau’s shorter arrangement of Alpöge’s construction and relying on the existing literature rather than on the Lean code.</span>
+    </li>
+    <li>
+      <span class="md-outlet">Olga Holtz · arXiv 2612.03144</span>
+      <a class="md-title" href="https://arxiv.org/abs/2612.03144" rel="noopener">The Riemann Hypothesis for humans</a>
+      <span class="md-note">A short derivation of RH following the Lean proof, Sernau’s simplification and Rubinstein’s exposition. By the author’s own account it is conditional: one arithmetic estimate is not derived in the paper.</span>
     </li>
   </ul>
 
