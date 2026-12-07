@@ -93,6 +93,24 @@ try { var t = localStorage.getItem("theme"); if (t === "light" || t === "dark") 
   <h2>2026</h2>
   <ol>
     <li class="ev" data-cats="new formal" style="--c: var(--c-new)">
+      <span class="ev-date">Dec 4, 2026</span>
+      <h3><a href="https://github.com/openai/math/tree/main/preprints/Exotic-four-spheres-detected-by-Khovanov-homology-December-4-2026" rel="noopener">OpenAI claims a disproof of the smooth 4D Poincaré conjecture</a></h3>
+      <p>OpenAI posts six manuscripts, produced by an unreleased internal model, constructing exotic four-spheres, the lead one detected by Khovanov homology. If correct, this settles the last open case of the Poincaré conjecture in the negative. Review is pending.</p>
+      <div class="ev-meta"><span class="tag" style="--c: var(--c-new)"><span class="dot" aria-hidden="true"></span>New mathematics</span><span class="tag" style="--c: var(--c-formal)"><span class="dot" aria-hidden="true"></span>Formalization</span><span class="ev-src">OpenAI (GitHub)</span></div>
+    </li>
+    <li class="ev" data-cats="formal" style="--c: var(--c-formal)">
+      <span class="ev-date">Dec 4, 2026</span>
+      <h3><a href="https://www.claymath.org/news/millennium-prize-problems-update/" rel="noopener">The Clay Institute responds to the Riemann Hypothesis claim</a></h3>
+      <p>The Clay Mathematics Institute calls Alpöge’s announcement “a moment of enormous historic significance” and says it will monitor the claim closely. It notes that the Millennium Prize rules were written when formal proof verification was far less developed, but that their principles remain valid. It does not say whether the proof qualifies for the prize.</p>
+      <div class="ev-meta"><span class="tag" style="--c: var(--c-formal)"><span class="dot" aria-hidden="true"></span>Formalization</span><span class="ev-src">Clay Mathematics Institute</span></div>
+    </li>
+    <li class="ev" data-cats="new collab" style="--c: var(--c-new)">
+      <span class="ev-date">Dec 3, 2026</span>
+      <h3><a href="https://github.com/google-deepmind/superhuman/tree/main/cohen_lenstra" rel="noopener">Cohen–Lenstra for 5-torsion</a></h3>
+      <p>Carlo Pagano, working with Google DeepMind agents built on an internal Gemini 4, posts a proof that the 5-torsion in class groups of imaginary quadratic fields has average size 2, as predicted by the Cohen–Lenstra heuristics in 1984. A Lean formalization is promised. Review is pending.</p>
+      <div class="ev-meta"><span class="tag" style="--c: var(--c-new)"><span class="dot" aria-hidden="true"></span>New mathematics</span><span class="tag" style="--c: var(--c-collab)"><span class="dot" aria-hidden="true"></span>Human–AI collaboration</span><span class="ev-src">Google DeepMind (GitHub)</span></div>
+    </li>
+    <li class="ev" data-cats="new formal" style="--c: var(--c-new)">
       <span class="ev-date">Nov 30, 2026</span>
       <h3><a href="https://github.com/anthropics/formal-math/tree/main/lattices" rel="noopener">Anthropic releases four papers on lattice cryptography</a></h3>
       <p>Anthropic releases four papers on lattice cryptography, found with unreleased Claude models and formalized in Lean. One gives a quasi-polynomial quantum algorithm for lattice problems behind the NIST post-quantum standards ML-KEM and ML-DSA; its cost grows exponentially in the lattice rank, so the standards are not broken in practice, but confidence in structured lattices is shaken. The other three raise confidence in unstructured lattices.</p>
@@ -103,6 +121,18 @@ try { var t = localStorage.getItem("theme"); if (t === "light" || t === "dark") 
       <h3><a href="../rh-claims/">Claimed proofs of the Extended Riemann Hypothesis for totally real fields</a></h3>
       <p>AxiomMath posts a preprint and a Lean 4 proof that Dedekind zeta functions of totally real fields (and of CM fields) have no zeros with real part above 1/2, extending the method of Alpöge and Claude; the Lean proof is conditional on three published theorems, taken as axioms. The same day, Baiying Liu posts a preprint claiming the Riemann Hypothesis for Dedekind zeta functions of totally real and CM fields.</p>
       <div class="ev-meta"><span class="tag" style="--c: var(--c-new)"><span class="dot" aria-hidden="true"></span>New mathematics</span><span class="tag" style="--c: var(--c-formal)"><span class="dot" aria-hidden="true"></span>Formalization</span><span class="ev-src">My RH updates page</span></div>
+    </li>
+    <li class="ev" data-cats="new" style="--c: var(--c-new)">
+      <span class="ev-date">Nov 24, 2026</span>
+      <h3><a href="https://github.com/openai/math/blob/main/history.md#november-24-2026" rel="noopener">The matrix multiplication exponent is 9/4</a></h3>
+      <p>OpenAI claims a lower bound, for formal arithmetic circuits, matching its October upper bound, so that the matrix multiplication exponent ω would be exactly 9/4 = 2.25 over every field. The algorithms are galactic, with no practical impact. Verification is pending.</p>
+      <div class="ev-meta"><span class="tag" style="--c: var(--c-new)"><span class="dot" aria-hidden="true"></span>New mathematics</span><span class="ev-src">OpenAI (GitHub)</span></div>
+    </li>
+    <li class="ev" data-cats="new formal" style="--c: var(--c-new)">
+      <span class="ev-date">Nov 23, 2026</span>
+      <h3><a href="https://github.com/anthropics/formal-math/tree/main/vp-vnp" rel="noopener">VP ≠ VNP, twice in one day</a></h3>
+      <p>Anthropic posts a 70-page proof by an internal Claude model that VP ≠ VNP over every field, Valiant’s 1979 algebraic analogue of P vs NP, with a Lean formalization. OpenAI posts its own proof hours later. No human has yet checked either proof, and neither settles P vs NP.</p>
+      <div class="ev-meta"><span class="tag" style="--c: var(--c-new)"><span class="dot" aria-hidden="true"></span>New mathematics</span><span class="tag" style="--c: var(--c-formal)"><span class="dot" aria-hidden="true"></span>Formalization</span><span class="ev-src">Anthropic (GitHub)</span></div>
     </li>
     <li class="ev" data-cats="new formal" style="--c: var(--c-new)">
       <span class="ev-date">Nov 20, 2026</span>
@@ -359,7 +389,7 @@ try { var t = localStorage.getItem("theme"); if (t === "light" || t === "dark") 
   </ol>
 </section>
 
-<p class="tl-note">Last updated November 30, 2026.</p>
+<p class="tl-note">Last updated December 6, 2026.</p>
 
 </main>
 
