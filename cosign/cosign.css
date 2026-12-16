@@ -1,0 +1,55 @@
+/* Co-signature pages. Builds on the site's ../styles.css tokens. */
+.cs { max-width: 46rem; padding-top: 3.5rem; padding-bottom: 2rem; }
+@media (min-width: 880px) { .cs { padding-top: 4.5rem; } }
+.cs h1 { margin-bottom: 0.6rem; }
+.cs-sub { margin: 0 0 1.5rem; color: var(--muted); font: 400 1.1rem/1.5 var(--serif); }
+
+/* Tabs */
+.cs-tabs { display: flex; gap: 0.25rem; border-bottom: 1px solid var(--rule); margin: 2rem 0 1.5rem; }
+.cs-tabs button { font: 500 1rem var(--sans); background: none; border: 0; border-bottom: 2px solid transparent;
+  padding: 0.6rem 0.9rem; color: var(--muted); cursor: pointer; margin-bottom: -1px; }
+.cs-tabs button[aria-selected="true"] { color: var(--ink); border-bottom-color: var(--accent); font-weight: 600; }
+.cs-tabs button:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+.cs [hidden] { display: none !important; }
+
+/* Signature list */
+.cs-head { display: flex; justify-content: space-between; align-items: center; gap: 1rem; flex-wrap: wrap;
+  margin-bottom: 1rem; }
+.cs-count { margin: 0; font: 500 1.15rem var(--serif); }
+.cs-search { font: inherit; padding: 0.45rem 0.7rem; border: 1px solid var(--rule); border-radius: 6px;
+  background: var(--paper); color: var(--ink); width: min(16rem, 100%); }
+.cs-list { list-style: none; margin: 0; padding: 0; }
+.cs-list li { padding: 0.6rem 0; border-top: 1px solid var(--rule); }
+.cs-list li:first-child { border-top: 0; }
+.cs-name { font-weight: 600; }
+.cs-aff { color: var(--muted); }
+.cs-note { color: var(--muted); font-size: 0.95rem; }
+
+/* Post copy */
+.cs-post { font: 400 1.125rem/1.7 var(--serif); }
+.cs-post h2 { font: 500 1.5rem var(--serif); margin-top: 2rem; }
+.cs-post p { margin: 0 0 1.1rem; }
+
+/* Form */
+.cs-form { display: grid; gap: 1.25rem; margin-top: 1.5rem; }
+.cs-field label { display: block; font-weight: 600; margin-bottom: 0.3rem; }
+.cs-field .opt { font-weight: 400; color: var(--muted); }
+.cs-field input { font: inherit; width: 100%; padding: 0.6rem 0.75rem; border: 1px solid var(--rule);
+  border-radius: 6px; background: var(--paper); color: var(--ink); }
+.cs-field input:focus { outline: 2px solid var(--accent); outline-offset: 1px; border-color: var(--accent); }
+.cs-help { margin: 0.35rem 0 0; color: var(--muted); font-size: 0.92rem; }
+.cs-private { display: flex; gap: 0.5rem; align-items: flex-start; margin: 0.4rem 0 0; padding: 0.55rem 0.75rem;
+  background: var(--accent-soft); border-radius: 6px; font-size: 0.92rem; }
+.cs-private svg { flex: none; width: 1rem; height: 1rem; margin-top: 0.2rem; stroke: var(--accent); fill: none;
+  stroke-width: 2; stroke-linecap: round; stroke-linejoin: round; }
+.cs-hp { position: absolute !important; left: -10000px; width: 1px; height: 1px; overflow: hidden; }
+.cs-form .btn { font: 600 1rem var(--sans); cursor: pointer; justify-self: start; }
+.cs-form .btn:disabled { opacity: 0.55; cursor: default; }
+.cs-msg { margin: 0; min-height: 1.5rem; }
+.cs-msg.err { color: #A3322A; }
+:root[data-theme="dark"] .cs-msg.err { color: #E0796F; }
+@media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) .cs-msg.err { color: #E0796F; } }
+.cs-done { padding: 1.25rem 1.4rem; border: 1px solid var(--rule); border-radius: 8px; background: var(--raised); }
+.cs-done h2 { margin: 0 0 0.4rem; font: 500 1.35rem var(--serif); }
+.cs-done p { margin: 0 0 0.5rem; }
+.cs-consent { color: var(--muted); font-size: 0.92rem; margin: 0; }
