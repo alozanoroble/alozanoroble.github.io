@@ -13,6 +13,8 @@
 .cs [hidden] { display: none !important; }
 
 /* Signature list */
+.cs-statement { margin: 0 0 1.5rem; padding: 0.9rem 1.1rem; border-left: 3px solid var(--accent);
+  background: var(--raised); font: italic 400 1.1rem/1.55 var(--serif); }
 .cs-head { display: flex; justify-content: space-between; align-items: center; gap: 1rem; flex-wrap: wrap;
   margin-bottom: 1rem; }
 .cs-count { margin: 0; font: 500 1.15rem var(--serif); }
