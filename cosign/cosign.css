@@ -56,3 +56,6 @@
 .cs-done h2 { margin: 0 0 0.4rem; font: 500 1.35rem var(--serif); }
 .cs-done p { margin: 0 0 0.5rem; }
 .cs-consent { color: var(--muted); font-size: 0.92rem; margin: 0; }
+.cs-fig { margin: 1.5rem 0; }
+.cs-fig img { display: block; max-width: 100%; height: auto; border: 1px solid var(--rule); border-radius: 6px; }
+.cs-post a { text-decoration: underline; text-decoration-thickness: 1px; }
