@@ -120,7 +120,11 @@ try { var t = localStorage.getItem("theme"); if (t === "light" || t === "dark") 
     .then(function (r) { return r.json(); })
     .then(function (out) {
       if (!out.ok) throw new Error();
-      all = out.signatures;
+      // Alphabetical by first name (the name as written), ignoring case and accents.
+      all = out.signatures.slice().sort(function (a, b) {
+        return a.name.localeCompare(b.name, undefined, { sensitivity: "base" }) ||
+               (a.affiliation || "").localeCompare(b.affiliation || "", undefined, { sensitivity: "base" });
+      });
       count.textContent = all.length === 1 ? "1 signature" : all.length.toLocaleString() + " signatures";
       if (all.length > 10) search.hidden = false;
       render(all);
