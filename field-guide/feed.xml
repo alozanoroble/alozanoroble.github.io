@@ -6,7 +6,14 @@
   <link rel="self" href="https://mathandcobb.org/field-guide/feed.xml"/>
   <id>https://mathandcobb.org/field-guide/</id>
   <author><name>Álvaro Lozano-Robledo</name></author>
-  <updated>2026-12-16T12:00:00Z</updated>
+  <updated>2026-12-26T12:00:00Z</updated>
+  <entry>
+    <title>A follow-up on the criticism of Alpöge and Anthropic</title>
+    <link href="https://mathandcobb.org/field-guide/a-follow-up-on-the-criticism-of-alpoge-and-anthropic/"/>
+    <id>https://mathandcobb.org/field-guide/a-follow-up-on-the-criticism-of-alpoge-and-anthropic/</id>
+    <updated>2026-12-26T12:00:00Z</updated>
+    <summary>On December 15 and 16, 2026, I posted a video and a blog post , respectively, condemning Alpöge and Anthropic for their anti-scientific behavior. On December 18, _alpoge_ /status/2134034224642773475&quot;&gt;Alpöge replied to the …</summary>
+  </entry>
   <entry>
     <title>Condemn Alpöge and Anthropic’s anti-scientific behavior</title>
     <link href="https://mathandcobb.org/field-guide/condemn-alpoge-and-anthropics-anti-scientific-behavior/"/>
@@ -139,12 +146,5 @@
     <id>https://mathandcobb.org/field-guide/jobs-in-math/</id>
     <updated>2020-07-26T12:00:00Z</updated>
     <summary>So you are almost there, you are making good progress on your thesis, and you are starting to think about jobs. Your goal is an academic job when you graduate, maybe a cool (research or teaching) postdoc, or even better, a …</summary>
-  </entry>
-  <entry>
-    <title>The Day She Proved It</title>
-    <link href="https://mathandcobb.org/field-guide/the-day-she-proved-it/"/>
-    <id>https://mathandcobb.org/field-guide/the-day-she-proved-it/</id>
-    <updated>2020-07-13T12:00:00Z</updated>
-    <summary>This preprint has not undergone peer review (when applicable) or any post-submission improvements or corrections. The Version of Record of this article is published in The Mathematical Intelligencer , and is available online at …</summary>
   </entry>
 </feed>
