@@ -48,9 +48,10 @@
 .fg-title { font: 500 1.15rem/1.35 var(--serif); color: var(--ink); }
 .fg-title:hover { color: var(--accent); text-decoration: none; }
 .fg-ex { color: var(--muted); font-size: 0.95rem; }
-.fg-year li.has-thumb { grid-template-columns: 5.5rem 1fr 9rem; }
-.fg-thumb img { display: block; width: 100%; max-width: 9rem; height: auto; aspect-ratio: 3 / 2; object-fit: cover; border-radius: 4px; }
-@media (max-width: 560px) { .fg-year li, .fg-year li.has-thumb { grid-template-columns: 1fr; } .fg-thumb img { max-width: 14rem; } }
+.fg-year li.has-thumb { grid-template-columns: 5.5rem 4.5rem 1fr; }
+.fg-thumb { padding-top: 0.2rem; }
+.fg-thumb img { display: block; width: 4.5rem; height: 4.5rem; object-fit: cover; border-radius: 4px; }
+@media (max-width: 560px) { .fg-year li { grid-template-columns: 1fr; } .fg-year li.has-thumb { grid-template-columns: 4rem 1fr; } .fg-year li.has-thumb .fg-date { grid-column: 1 / -1; } .fg-thumb img { width: 4rem; height: 4rem; } }
 .fg-src { color: var(--muted); font-size: 0.92rem; margin-top: 2.5rem; }
 
 /* post */
