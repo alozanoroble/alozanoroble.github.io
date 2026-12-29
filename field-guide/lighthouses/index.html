@@ -1,0 +1,97 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Lighthouses · A Field Guide to Mathematics</title>
+<meta name="description" content="The Millennium Prize problems are often described as &quot;lighthouses,&quot; yet the general public tends to mistake them for &quot;finish lines.&quot; Proving one by no means closes a field – it only marks our arrival …">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%230E6E68'/%3E%3Ctext x='16' y='22' font-family='Georgia,serif' font-size='16' text-anchor='middle' fill='%23FCFBF8'%3EAL%3C/text%3E%3C/svg%3E">
+<link rel="alternate" type="application/atom+xml" title="A Field Guide to Mathematics" href="../../field-guide/feed.xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=Source+Sans+3:wght@400;500;600&family=Spectral:ital,wght@0,400;0,500;0,600;1,400&display=swap" rel="stylesheet">
+<script>
+try { var t = localStorage.getItem("theme"); if (t === "light" || t === "dark") document.documentElement.dataset.theme = t; } catch (e) {}
+</script>
+<link rel="stylesheet" href="../../styles.css">
+<link rel="stylesheet" href="../../field-guide/fieldguide.css">
+</head>
+<body>
+
+<div class="bg-art" aria-hidden="true">
+<svg viewBox="0 0 240 200" preserveAspectRatio="xMidYMid meet">
+      <line class="axis" x1="0" y1="100" x2="240" y2="100"/>
+      <line class="axis" x1="100" y1="0" x2="100" y2="200"/>
+      <path class="curve" d="M235.0,-21.0 L227.5,-10.5 L220.0,-0.6 L212.7,8.9 L205.5,17.8 L198.4,26.2 L191.4,34.0 L184.6,41.2 L177.8,47.8 L171.2,53.7 L164.7,58.8 L158.3,63.0 L152.0,66.3 L145.9,68.6 L139.9,69.9 L134.0,70.2 L128.2,69.7 L122.5,68.7 L117.0,67.3 L111.6,65.7 L106.3,64.0 L101.2,62.4 L96.2,60.8 L91.3,59.4 L86.5,58.1 L81.9,57.1 L77.5,56.3 L73.1,55.7 L68.9,55.4 L64.9,55.3 L61.0,55.4 L57.2,55.8 L53.7,56.5 L50.2,57.4 L46.9,58.5 L43.8,59.9 L40.8,61.5 L38.0,63.3 L35.4,65.4 L33.0,67.7 L30.7,70.2 L28.6,72.9 L26.8,75.9 L25.1,79.1 L23.7,82.5 L22.4,86.2 L21.5,90.1 L20.8,94.5 L20.5,100.0 L20.8,105.5 L21.5,109.9 L22.4,113.8 L23.7,117.5 L25.1,120.9 L26.8,124.1 L28.6,127.1 L30.7,129.8 L33.0,132.3 L35.4,134.6 L38.0,136.7 L40.8,138.5 L43.8,140.1 L46.9,141.5 L50.2,142.6 L53.7,143.5 L57.2,144.2 L61.0,144.6 L64.9,144.7 L68.9,144.6 L73.1,144.3 L77.5,143.7 L81.9,142.9 L86.5,141.9 L91.3,140.6 L96.2,139.2 L101.2,137.6 L106.3,136.0 L111.6,134.3 L117.0,132.7 L122.5,131.3 L128.2,130.3 L134.0,129.8 L139.9,130.1 L145.9,131.4 L152.0,133.7 L158.3,137.0 L164.7,141.2 L171.2,146.3 L177.8,152.2 L184.6,158.8 L191.4,166.0 L198.4,173.8 L205.5,182.2 L212.7,191.1 L220.0,200.6 L227.5,210.5 L235.0,221.0"/>
+      <line class="secant" x1="8" y1="62" x2="232" y2="62"/>
+      <line class="reflect" x1="40" y1="62" x2="40" y2="138"/>
+      <circle class="pt" cx="100" cy="62" r="2.6"/>
+      <circle class="pt" cx="160" cy="62" r="2.6"/>
+      <circle class="pt ghost" cx="40" cy="62" r="2.6"/>
+      <circle class="pt sum" cx="40" cy="138" r="2.6"/>
+    </svg>
+</div>
+
+<header class="top">
+  <div class="wrap top-inner">
+    <a class="brand" href="../../">Á. Lozano-Robledo</a>
+    <nav aria-label="Sections">
+      <a href="../../#about">About</a>
+      <a href="../../books/">Writing and Videos</a>
+      <a href="../../courses/">Courses</a>
+      <a href="../../#apps">Apps</a>
+      <a href="../../field-guide/" aria-current="page">Blog</a>
+      <a href="../../gear/">Shop</a>
+      <button class="theme-toggle" type="button" aria-label="Switch to dark mode">
+        <svg class="i-moon" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 14.5A8 8 0 0 1 9.5 4a8 8 0 1 0 10.5 10.5z"/></svg>
+        <svg class="i-sun" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg>
+      </button>
+    </nav>
+  </div>
+</header>
+
+<main class="wrap fg fg-post">
+
+<a class="fg-strip" href="../"><span class="kicker">Blog</span><span class="fg-strip-name">A Field Guide to Mathematics</span></a>
+<h1>Lighthouses</h1>
+<p class="fg-meta"><time datetime="2026-12-29">December 29, 2026</time></p>
+
+<article class="fg-content">
+<img src="../img/lighthouses/lighthouses.jpg" alt="A painting of a rocky coast at dusk: a stone lighthouse on a headland, a winding path with travelers carrying lanterns, a group of hikers around a blackboard of equations, and many more lighthouses glowing on distant islands" style="max-width:100%">
+
+<p>The Millennium Prize problems are often described as "lighthouses," yet the general public tends to mistake them for "finish lines." Proving one by no means closes a field – it only marks our arrival at one checkpoint among infinitely many mathematical checkpoints that are now starting to be barely visible, flickering in the distance. Knowing a theorem is true without understanding its proof, though, gets you no closer to the lighthouse.</p>
+
+<p>A formalized proof is valuable, no doubt, because it solidifies the standing of the lighthouse and, to some extent, can make it shine even brighter and seem more appealing to reach. You see, some of our lighthouses appear remarkably solid, having stood for decades or even centuries as we have tested their structural integrity from every conceivable angle. But some of these towers were built on shaky ground, and it is not entirely clear that they will stand forever. They might very well collapse as we approach them, and only then would we realize that they were a mirage after all. A formalized proof, in a sense, offers a certificate that the lighthouse will not crumble—and that it is indeed worth spending the time to reach it. It also confirms that the work of those mathematicians who ingeniously conceived such a monument, or worked tirelessly to build it, deserves to be celebrated and admired.</p>
+
+<p>In this analogy, the human understanding of the proof does not reside at the lighthouse: it is spread out along the path to the beacon. As Plato would tell you, the mathematical realm is incredibly rich and we mathematicians enjoy our time on the road because of the wealth of examples, counterexamples, definitions, theorems and corollaries –and the beauty, most of all the beauty! –  that we find on the way to our favorite lighthouses. Intricate formalized proofs, once analyzed by AI models, may provide some clues about the path to follow, which is another point in favor of these certificates. But at the end of the day, it is for humans to travel the path and take their time to explore the territory visible from the road, just in case there are other side quests worth pursuing before we reach the next check point.</p>
+
+<p>When a lighthouse is worth reaching, the path to the beacon is often more interesting than the destination. In fact, if we were to skip the entire path to the lighthouse, the next checkpoints would likely not light up, leaving darkness both behind and ahead of us. Even in the best-case scenario of an AI-discovered proof, the process may be counterproductive in the long run: suppose a model proves a great conjecture and clearly lays out the path from beginning to end (which is honestly still rare at this point in time), allowing us to race from where we are all the way to the lighthouse in record time. In that case, very few people (perhaps, no one) will find the time or desire to explore the territory from here to the tower, leaving the land in between in darkness for the foreseeable future.</p>
+
+<p>Moreover, much like the Tusken Raiders, mathematicians travel in packs along these winding roads. We prefer it this way, because each of us can spot different hidden gems that our varied backgrounds allow us to recognize. Sometimes a mathematician will skip ahead and arrive at a checkpoint before anyone else, but typically they will quickly backtrack and show the way to the rest of us, explaining in detail each of the necessary steps to arrive safely at the lighthouse.</p>
+
+<p>However, if someone (or, say, a frontier model lab) rockets to a checkpoint and, once there, spends no effort guiding the community along the path, they may have reached the lighthouse, but they will be alone when there should have been a community with them. Some people outside mathematics may see one person standing tall at the lighthouse and consider this a monumental achievement, but it is in fact a cause for concern. The lighthouse is still there, but now there is no clear path for the rest of us to reach it, and the motivation to travel that winding road diminishes. As a result, only a handful of people are likely to make it to that checkpoint. If the same process happens several times in a row, with one person or lab racing ahead to checkpoint after checkpoint, there will come a time when no one else can reach those lighthouses, and everything in between might fade and disappear.</p>
+
+<p>As recently as a year ago, reaching a lighthouse was a rare event. However, AI advances in mathematics are causing a great deal of chaos in the field, as prominent lighthouses are now being reached, or falling to some exotic counterexample, on a weekly—or almost daily—basis. The mathematical community is relatively small (probably fewer than 100,000 active research mathematicians worldwide), and researchers are simply overwhelmed by the shocking news of lighthouses being claimed day after day. It is almost impossible to focus on one piece of news when another lighthouse is unceremoniously reached the very next day.</p>
+
+<p>And these announcements come with hundreds or even thousands of pages of barely comprehensible AI-generated documents that are supposed to contain detailed instructions for humans to get to the lighthouse, but in reality are unreadable beyond the first few pages. As I mentioned above, the motivation to wade through those dense pages is almost nonexistent, so the community is having a very hard time reaching any one of these lighthouses. Even choosing which one to visit next has become a difficult decision.</p>
+
+<p>Many of us, though, are still hopeful that there are sustainable ways to use AI in mathematics that allow the discipline—and mathematicians—to progress and even flourish. There is already an abundance of examples of colleagues—working independently or in research teams—who have used AI models to reach a lighthouse and written beautiful documents explaining the path to it, meant for other humans to read and understand. From them, we can learn new ideas and techniques that allow us to explore not only the path to that particular beacon, but other paths in similar ways. Mathematicians will find ways to make AI progress sustainable. However, Labs and other opportunists that are reaching lighthouses at any cost for the sake of fame and publicity continue to cause a great deal of damage, and this should be loudly denounced by the community.</p>
+
+<p>It is certainly a challenging time for the field—and for those of us in it. As always, it is even more challenging for early-career mathematicians who are trying to learn the ropes while the ground beneath them keeps being rocked by powerful earthquakes at every step. And yet, I remain hopeful that all of us, and particularly the more senior members of the community, will work together to stabilize the field by establishing new norms and guidelines on how to safely explore the terrain and reach lighthouses, so that for each one we arrive at, ten more appear in the distance.</p>
+</article>
+
+<div class="fg-foot"><p class="fg-tags"><span class="fg-tag">Mathematics</span><span class="fg-tag">Research</span></p></div>
+
+<nav class="fg-pager" aria-label="More posts"><a class="fg-prev" href="../a-follow-up-on-the-criticism-of-alpoge-and-anthropic/"><span>← Older</span>A follow-up on the criticism of Alpöge and Anthropic</a><span></span></nav>
+
+</main>
+
+<footer class="wrap foot">
+  <p>© 2020–2026 Álvaro Lozano-Robledo · <a href="../../">Home</a> · <a href="../../field-guide/">A Field Guide to Mathematics</a> · <a href="../../field-guide/feed.xml">Feed</a></p>
+  <p class="ai-note">Declaration of AI use: this website was created with the help of an LLM. The blog posts themselves were written by me.</p>
+</footer>
+
+<script src="../../theme.js"></script>
+<script data-goatcounter="https://alozanoroble.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
+</body>
+</html>

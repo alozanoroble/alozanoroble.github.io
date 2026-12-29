@@ -6,7 +6,14 @@
   <link rel="self" href="https://mathandcobb.org/field-guide/feed.xml"/>
   <id>https://mathandcobb.org/field-guide/</id>
   <author><name>Álvaro Lozano-Robledo</name></author>
-  <updated>2026-12-26T12:00:00Z</updated>
+  <updated>2026-12-29T12:00:00Z</updated>
+  <entry>
+    <title>Lighthouses</title>
+    <link href="https://mathandcobb.org/field-guide/lighthouses/"/>
+    <id>https://mathandcobb.org/field-guide/lighthouses/</id>
+    <updated>2026-12-29T12:00:00Z</updated>
+    <summary>The Millennium Prize problems are often described as &quot;lighthouses,&quot; yet the general public tends to mistake them for &quot;finish lines.&quot; Proving one by no means closes a field – it only marks our arrival at one checkpoint among …</summary>
+  </entry>
   <entry>
     <title>A follow-up on the criticism of Alpöge and Anthropic</title>
     <link href="https://mathandcobb.org/field-guide/a-follow-up-on-the-criticism-of-alpoge-and-anthropic/"/>
@@ -139,12 +146,5 @@
     <id>https://mathandcobb.org/field-guide/jobs-search-round-1/</id>
     <updated>2020-08-10T12:00:00Z</updated>
     <summary>This post is Part 1 of a series of posts on my own twists and turns searching for academic jobs in mathematics. This post is about my first round on the job hunt, during my last year in grad school, and it is, like many other …</summary>
-  </entry>
-  <entry>
-    <title>How to Apply for Academic Jobs in Math (or “How to Grad School”)</title>
-    <link href="https://mathandcobb.org/field-guide/jobs-in-math/"/>
-    <id>https://mathandcobb.org/field-guide/jobs-in-math/</id>
-    <updated>2020-07-26T12:00:00Z</updated>
-    <summary>So you are almost there, you are making good progress on your thesis, and you are starting to think about jobs. Your goal is an academic job when you graduate, maybe a cool (research or teaching) postdoc, or even better, a …</summary>
   </entry>
 </feed>
